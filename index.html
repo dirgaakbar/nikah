@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan Premium</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="weddingMusic" loop>
+        <source src="link-musik-kamu.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="loader">
+        <div class="loader-content">
+            <h1 class="monogram">P & W</h1>
+            <div class="gold-line"></div>
+        </div>
+    </div>
+
+    <section id="cover">
+        <div class="particles"></div>
+        <div class="cover-content" data-aos="fade-up">
+            <p class="subtitle">WEDDING INVITATION</p>
+            <h1 class="couple-name">Pria & Wanita</h1>
+            <div class="guest-box">
+                <p>Kepada Bapak/Ibu/Saudara/i:</p>
+                <h2 id="guestName">Nama Tamu</h2>
+            </div>
+            <button onclick="openInvitation()" class="btn-gold">Buka Undangan</button>
+        </div>
+    </section>
+
+    <main id="main-invitation" style="display:none;">
+        
+        <section class="hero">
+            <div class="hero-img"></div>
+            <div class="hero-text" data-aos="fade-up">
+                <h2>Pria & Wanita</h2>
+                <p>12 . 12 . 2026</p>
+            </div>
+        </section>
+
+        <section class="details">
+            <div class="container">
+                <div class="card" data-aos="fade-right">
+                    <h3>Akad Nikah</h3>
+                    <p>08.00 - 10.00 WIB</p>
+                    <p>Masjid Agung Kota</p>
+                </div>
+                <div class="card" data-aos="fade-left">
+                    <h3>Resepsi</h3>
+                    <p>11.00 - Selesai</p>
+                    <p>Ballroom Hotel Mulia</p>
+                </div>
+                <a href="https://maps.google.com" target="_blank" class="btn-maps">Lihat Lokasi</a>
+            </div>
+        </section>
+
+        <section class="rsvp">
+            <div class="container" data-aos="zoom-in">
+                <h3>Konfirmasi Kehadiran</h3>
+                <form id="rsvpForm">
+                    <input type="text" name="nama" placeholder="Nama Anda" required>
+                    <select name="kehadiran">
+                        <option value="hadir">Hadir</option>
+                        <option value="tidak">Tidak Hadir</option>
+                    </select>
+                    <textarea name="ucapan" placeholder="Berikan ucapan & doa"></textarea>
+                    <button type="submit" class="btn-gold">Kirim RSVP</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <button id="muteBtn" onclick="toggleMusic()" class="mute-btn">🎵</button>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
